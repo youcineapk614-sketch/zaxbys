@@ -1,0 +1,305 @@
+{
+  "checked": "2026-12-27",
+  "source": "workstream",
+  "maxAgeDays": 45,
+  "oldAfterDays": 30,
+  "openings": 1197,
+  "stores": 268,
+  "cities": 186,
+  "states": [
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "count": 314,
+      "crewStart": 11,
+      "crewStartN": 129
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "count": 206,
+      "crewStart": 12,
+      "crewStartN": 115
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "count": 185,
+      "crewStart": 10,
+      "crewStartN": 67
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "count": 184,
+      "crewStart": 12,
+      "crewStartN": 38
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "count": 118,
+      "crewStart": 11.5,
+      "crewStartN": 60
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "count": 47,
+      "crewStart": 16,
+      "crewStartN": 12
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "count": 46,
+      "crewStart": 12,
+      "crewStartN": 16
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "count": 32,
+      "crewStart": 12,
+      "crewStartN": 12
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "count": 30,
+      "crewStart": 15,
+      "crewStartN": 6
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "count": 24,
+      "crewStart": 12,
+      "crewStartN": 14
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "count": 11,
+      "crewStart": 12,
+      "crewStartN": 6
+    }
+  ],
+  "groupCounts": {
+    "cashier": 269,
+    "cook": 266,
+    "team": 48,
+    "shift": 101,
+    "asst": 314,
+    "gm": 177,
+    "other": 22
+  },
+  "pay": {
+    "cashier": {
+      "n": 216,
+      "typicalLow": 11,
+      "typicalHigh": 14,
+      "min": 7.25,
+      "max": 20
+    },
+    "cook": {
+      "n": 215,
+      "typicalLow": 12,
+      "typicalHigh": 13,
+      "min": 7.25,
+      "max": 19
+    },
+    "team": {
+      "n": 44,
+      "typicalLow": 15,
+      "typicalHigh": 15,
+      "min": 10,
+      "max": 25
+    },
+    "shift": {
+      "n": 63,
+      "typicalLow": 16,
+      "typicalHigh": 17,
+      "min": 13,
+      "max": 20
+    },
+    "asstHourly": {
+      "n": 186,
+      "typicalLow": 15.5,
+      "typicalHigh": 18,
+      "min": 10,
+      "max": 26.44
+    },
+    "asstSalary": {
+      "n": 75,
+      "typicalLow": 40000,
+      "typicalHigh": 41000,
+      "min": 38000,
+      "max": 55000
+    },
+    "gmSalary": {
+      "n": 85,
+      "typicalLow": 58000,
+      "typicalHigh": 70000,
+      "min": 38000,
+      "max": 95000
+    },
+    "allSalary": {
+      "n": 167,
+      "typicalLow": 47000,
+      "typicalHigh": 55000,
+      "min": 30000,
+      "max": 95000
+    }
+  },
+  "crewPay": {
+    "n": 475,
+    "typicalLow": 12,
+    "typicalHigh": 14,
+    "min": 7.25,
+    "max": 25
+  },
+  "benefits": {
+    "crew": {
+      "Flexible schedule": 77,
+      "Paid time off": 13,
+      "Health insurance": 37,
+      "401(k)": 14,
+      "401(k) matching": 35,
+      "Employee discount": 83,
+      "Paid training": 60,
+      "Dental insurance": 29,
+      "Vision insurance": 22,
+      "Life insurance": 15,
+      "Disability insurance": 13,
+      "Referral program": 60,
+      "Other": 7
+    },
+    "managers": {
+      "Health insurance": 85,
+      "Dental insurance": 83,
+      "Vision insurance": 71,
+      "401(k)": 34,
+      "401(k) matching": 38,
+      "Employee discount": 82,
+      "Paid training": 64,
+      "Paid time off": 75,
+      "Flexible schedule": 75,
+      "Other": 13,
+      "Referral program": 45,
+      "Life insurance": 39,
+      "Disability insurance": 15,
+      "Mileage reimbursement": 1,
+      "Profit sharing": 5
+    },
+    "crewN": 583,
+    "managersN": 592
+  },
+  "shifts": {
+    "weekend": 78,
+    "night": 63,
+    "day": 59,
+    "fullAndPart": 61
+  },
+  "indeed": {
+    "stats_source": "indeed",
+    "total_openings": 3602,
+    "openings_by_title": [
+      {
+        "title": "Cook",
+        "count": 885
+      },
+      {
+        "title": "Cashier",
+        "count": 842
+      },
+      {
+        "title": "General Manager",
+        "count": 445
+      },
+      {
+        "title": "Shift Leader",
+        "count": 387
+      },
+      {
+        "title": "Restaurant Staff",
+        "count": 203
+      }
+    ],
+    "openings_by_city": [
+      {
+        "city": "Jackson, TN",
+        "count": 142
+      },
+      {
+        "city": "Mobile, AL",
+        "count": 61
+      },
+      {
+        "city": "Atlanta, GA",
+        "count": 52
+      },
+      {
+        "city": "Greenville, SC",
+        "count": 51
+      },
+      {
+        "city": "Columbia, SC",
+        "count": 50
+      }
+    ],
+    "overall_rating": 3.4,
+    "review_count": 7667,
+    "category_ratings": {
+      "work_life_balance": 3.3,
+      "pay_benefits": 2.7,
+      "job_security": 3,
+      "management": 3.1,
+      "culture": 3.3
+    },
+    "salaries": [
+      {
+        "job": "Cook",
+        "avg": 12.14,
+        "unit": "hour",
+        "reports": 812
+      },
+      {
+        "job": "Cashier",
+        "avg": 11.93,
+        "unit": "hour",
+        "reports": 705
+      },
+      {
+        "job": "Team Member",
+        "avg": 12.67,
+        "unit": "hour",
+        "reports": 120
+      },
+      {
+        "job": "Shift Manager",
+        "avg": 15.59,
+        "unit": "hour",
+        "reports": 96
+      },
+      {
+        "job": "Assistant Manager",
+        "avg": 17.23,
+        "unit": "hour",
+        "reports": 518
+      },
+      {
+        "job": "Restaurant Manager",
+        "avg": 17.18,
+        "unit": "hour",
+        "reports": 69
+      },
+      {
+        "job": "General Manager",
+        "avg": 57485,
+        "unit": "year",
+        "reports": 322
+      }
+    ]
+  }
+}

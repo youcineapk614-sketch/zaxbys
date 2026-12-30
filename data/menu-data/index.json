@@ -1,0 +1,1861 @@
+{
+ "brand": "zaxbys",
+ "brandName": "Zaxby's",
+ "scrapedAt": "2026-12-24T20:15:06.352Z",
+ "exportedAt": "2026-12-24T20:17:29.046Z",
+ "store": {
+  "id": 175212,
+  "address": "1152 S Hairston Rd, Stone Mountain, GA 30088"
+ },
+ "nutritionGuide": {
+  "file": "nai-2026-12-12.pdf",
+  "read_at": "2026-12-12T06:18:36.075Z"
+ },
+ "categories": [
+  {
+   "name": "Featured Items",
+   "slug": "featured-items",
+   "parent": null,
+   "items": [
+    "lemon-pepper-hot-wings-things",
+    "honey-chipotle-wings-things",
+    "honey-chipotle-great-8-boneless-wings-meal",
+    "honey-chipotle-chicken-finger-plate",
+    "peppermint-cookies-cream-milkshake",
+    "20-wings-for-20",
+    "lemon-pepper-wings-things-meal",
+    "30-wings-for-30",
+    "chicken-fingerz-zax-packz",
+    "big-zax-snak-meal",
+    "chicken-bacon-ranch-loaded-fries",
+    "chicken-fajita-quesadilla",
+    "chicken-bacon-ranch-quesadilla",
+    "3-nibblerz",
+    "dry-rub-wings-things-meal",
+    "dry-rub-traditional-wings-meal",
+    "dry-rub-chicken-finger-plate"
+   ]
+  },
+  {
+   "name": "Exclusive Offers & Limited Time Items",
+   "slug": "exclusive-offers-limited-time-items",
+   "parent": null,
+   "items": [
+    "lemon-pepper-hot-wings-things",
+    "honey-chipotle-wings-things",
+    "honey-chipotle-great-8-boneless-wings-meal",
+    "honey-chipotle-chicken-finger-plate",
+    "peppermint-cookies-cream-milkshake",
+    "lemon-pepper-wings-things-meal",
+    "lemon-pepper-traditional-wings-meal",
+    "lemon-pepper-chicken-finger-plate",
+    "chicken-bacon-ranch-quesadilla",
+    "chicken-fajita-quesadilla",
+    "chicken-fingerz-zax-packz",
+    "boneless-wings-zax-packz",
+    "chicken-fingerz-tater-chips-zax-packz",
+    "boneless-wings-zax-packz-with-tater-chips",
+    "dry-rub-wings-things-meal"
+   ]
+  },
+  {
+   "name": "Fingerz™ & Wings Meals",
+   "slug": "fingerz-wings-meals",
+   "parent": null,
+   "items": [
+    "wings-things-meal",
+    "chicken-finger-plate",
+    "big-zax-snak-meal",
+    "boneless-wings-meal",
+    "traditional-wings-meal"
+   ]
+  },
+  {
+   "name": "Sandwich Meals",
+   "slug": "sandwich-meals",
+   "parent": null,
+   "items": [
+    "kickin-chicken-sandwich",
+    "zaxbys-signature-sandwich",
+    "zaxbys-spicy-signature-sandwich",
+    "3-nibblerz",
+    "grilled-chicken-sandwich"
+   ]
+  },
+  {
+   "name": "Zalads®",
+   "slug": "zalads",
+   "parent": null,
+   "items": [
+    "asian-zensation-zalad",
+    "blue-zalad",
+    "the-cobb-zalad",
+    "the-house-zalad"
+   ]
+  },
+  {
+   "name": "Sides, Fingerz™ , Wings & Extras",
+   "slug": "sides-fingerz-wings-extras",
+   "parent": null,
+   "items": [
+    "chicken-bacon-ranch-quesadilla",
+    "chicken-fajita-quesadilla",
+    "chicken-bacon-ranch-loaded-fries",
+    "veggie-egg-rolls",
+    "2-nibblerz",
+    "fried-white-cheddar-bites",
+    "fried-pickles",
+    "chicken-fingerz",
+    "boneless-wings",
+    "traditional-wings",
+    "crinkle-fries",
+    "coleslaw-cup",
+    "asian-slaw",
+    "basket-of-texas-toast",
+    "extra-chicken-finger",
+    "the-nibbler"
+   ]
+  },
+  {
+   "name": "Treats",
+   "slug": "treats",
+   "parent": null,
+   "items": [
+    "peppermint-cookies-cream-milkshake",
+    "birthday-cake-milkshake",
+    "chocolate-milkshake",
+    "vanilla-milkshake",
+    "strawberry-milkshake",
+    "fried-cheesecake-bites-with-strawberry-sauce",
+    "chocolate-chip-cookies"
+   ]
+  },
+  {
+   "name": "Kids Meals",
+   "slug": "kids-meals",
+   "parent": null,
+   "items": [
+    "chicken-fingerz-kids-meals",
+    "grilled-cheese"
+   ]
+  },
+  {
+   "name": "Sauces & Dressings",
+   "slug": "sauces-dressings",
+   "parent": null,
+   "items": [
+    "extra-sauce",
+    "extra-dressing",
+    "extra-dry-rub",
+    "extra-sauce-8-oz",
+    "zax-sauce-16-oz"
+   ]
+  },
+  {
+   "name": "Drinks",
+   "slug": "drinks",
+   "parent": null,
+   "items": [
+    "drink",
+    "frozen-lemonade",
+    "frozen-strawberry-lemonade",
+    "handcrafted-lemonade",
+    "handcrafted-lemonade-iced-tea",
+    "handcrafted-strawberry-lemonade",
+    "handcrafted-peach-sweet-tea",
+    "kids-drink",
+    "milk",
+    "apple-juice",
+    "gallon-of-tea",
+    "gallon-of-lemonade",
+    "bottle-water"
+   ]
+  },
+  {
+   "name": "Zax Packz",
+   "slug": "zax-packz",
+   "parent": null,
+   "items": [
+    "chicken-fingerz-zax-packz",
+    "boneless-wings-zax-packz",
+    "chicken-fingerz-tater-chips-zax-packz",
+    "boneless-wings-zax-packz-with-tater-chips",
+    "chicken-fingerz-zax-pack-w-gallon-of-tea",
+    "boneless-wingz-zax-pack-w-gallon-of-tea"
+   ]
+  },
+  {
+   "name": "Platters",
+   "slug": "platters",
+   "parent": "Feed a Crowd",
+   "items": [
+    "chicken-fingerz-tater-chips-zax-packz",
+    "boneless-wings-zax-packz-with-tater-chips",
+    "chicken-fingerz-platter",
+    "sauced-fingerz-platter",
+    "boneless-wings-platter",
+    "traditional-wings-platter",
+    "chicken-fingerz-and-traditional-wings-zampler-platter",
+    "chicken-fingerz-and-boneless-wings-zampler-platter",
+    "nibblerz-platter",
+    "tater-chips-platter",
+    "texas-toast-platter",
+    "chicken-fingerz-zax-pack-w-gallon-of-tea",
+    "boneless-wingz-zax-pack-w-gallon-of-tea"
+   ]
+  },
+  {
+   "name": "Catering Bundles",
+   "slug": "catering-bundles",
+   "parent": "Feed a Crowd",
+   "items": [
+    "sauce-the-hallz-bundle",
+    "chicken-fingerz-zax-pack-w-gallon-of-tea",
+    "boneless-wingz-zax-pack-w-gallon-of-tea",
+    "3-fingers-boxed-lunch-w-bottled-water",
+    "signature-sandwich-boxed-lunch-w-bottled-water"
+   ]
+  },
+  {
+   "name": "Zalad® Platters",
+   "slug": "zalad-platters",
+   "parent": "Feed a Crowd",
+   "items": [
+    "asian-zensation-zalad-platter",
+    "house-zalad-platter",
+    "cobb-zalad-platter",
+    "garden-zalad-platter"
+   ]
+  },
+  {
+   "name": "Boxed Lunches",
+   "slug": "boxed-lunches",
+   "parent": "Feed a Crowd",
+   "items": [
+    "zaxby-s-signature-sandwich-boxed-lunch",
+    "grilled-chicken-sandwich-boxed-lunch",
+    "fingerz-boxed-lunch",
+    "nibbler-boxed-lunch",
+    "boneless-wings-boxed-lunch",
+    "asian-zensation-zalad-boxed-lunch",
+    "house-zalad-boxed-lunch",
+    "cobb-zalad-boxed-lunch",
+    "3-fingers-boxed-lunch-w-bottled-water",
+    "signature-sandwich-boxed-lunch-w-bottled-water"
+   ]
+  },
+  {
+   "name": "Sides, Desserts, Sauces & Drinks",
+   "slug": "sides-desserts-sauces-drinks",
+   "parent": "Feed a Crowd",
+   "items": [
+    "tater-chips-platter",
+    "texas-toast-platter",
+    "veggie-egg-roll-platter",
+    "cookie-platter",
+    "coleslaw",
+    "gallon-of-sweet-tea",
+    "gallon-of-unsweetened-tea",
+    "gallon-of-tea",
+    "gallon-of-lemonade",
+    "extra-sauce-8-oz",
+    "zax-sauce-16-oz",
+    "bottle-water"
+   ]
+  }
+ ],
+ "items": {
+  "lemon-pepper-hot-wings-things": {
+   "slug": "lemon-pepper-hot-wings-things",
+   "section": "specials",
+   "name": "Lemon Pepper Hot Wings & Things",
+   "price": 13.09,
+   "calories": {
+    "min": 1450,
+    "max": 1780
+   },
+   "image": "featured-items/lemon-pepper-hot-wings-and-things.webp",
+   "badge": null,
+   "categories": [
+    "featured-items",
+    "exclusive-offers-limited-time-items"
+   ]
+  },
+  "honey-chipotle-wings-things": {
+   "slug": "honey-chipotle-wings-things",
+   "section": "specials",
+   "name": "Honey Chipotle Wings & Things",
+   "price": 13.09,
+   "calories": {
+    "min": 1530,
+    "max": 1860
+   },
+   "image": "featured-items/honey-chipotle-wings-and-things.webp",
+   "badge": null,
+   "categories": [
+    "featured-items",
+    "exclusive-offers-limited-time-items"
+   ]
+  },
+  "honey-chipotle-great-8-boneless-wings-meal": {
+   "slug": "honey-chipotle-great-8-boneless-wings-meal",
+   "section": "specials",
+   "name": "Honey Chipotle Great 8 Boneless Wings Meal",
+   "price": 10.29,
+   "calories": {
+    "min": 1330,
+    "max": 1660
+   },
+   "image": "featured-items/honey-chipotle-great-8-boneless-wings-meal.webp",
+   "badge": null,
+   "categories": [
+    "featured-items",
+    "exclusive-offers-limited-time-items"
+   ]
+  },
+  "honey-chipotle-chicken-finger-plate": {
+   "slug": "honey-chipotle-chicken-finger-plate",
+   "section": "specials",
+   "name": "Honey Chipotle Chicken Finger Plate",
+   "price": 12.79,
+   "calories": {
+    "min": 1180,
+    "max": 1840
+   },
+   "image": "featured-items/honey-chipotle-chicken-finger-plate.webp",
+   "badge": null,
+   "categories": [
+    "featured-items",
+    "exclusive-offers-limited-time-items"
+   ]
+  },
+  "peppermint-cookies-cream-milkshake": {
+   "slug": "peppermint-cookies-cream-milkshake",
+   "section": "desserts",
+   "name": "Peppermint Cookies & Cream Milkshake",
+   "price": 5.59,
+   "calories": {
+    "min": 630,
+    "max": 740
+   },
+   "image": "treats/peppermint-cookies-and-cream-milkshake.webp",
+   "badge": null,
+   "categories": [
+    "featured-items",
+    "exclusive-offers-limited-time-items",
+    "treats"
+   ]
+  },
+  "20-wings-for-20": {
+   "slug": "20-wings-for-20",
+   "section": "specials",
+   "name": "20 Wings for $20",
+   "price": 20,
+   "calories": {
+    "min": 1520,
+    "max": 1940
+   },
+   "image": "featured-items/20-wings-for-20.webp",
+   "badge": null,
+   "categories": [
+    "featured-items"
+   ]
+  },
+  "lemon-pepper-wings-things-meal": {
+   "slug": "lemon-pepper-wings-things-meal",
+   "section": "specials",
+   "name": "Lemon Pepper Wings & Things Meal",
+   "price": 13.09,
+   "calories": {
+    "min": 1440,
+    "max": 1770
+   },
+   "image": "featured-items/lemon-pepper-wings-and-things-meal.webp",
+   "badge": null,
+   "categories": [
+    "featured-items",
+    "exclusive-offers-limited-time-items"
+   ]
+  },
+  "30-wings-for-30": {
+   "slug": "30-wings-for-30",
+   "section": "specials",
+   "name": "30 Wings for $30",
+   "price": 30,
+   "calories": {
+    "min": 2280,
+    "max": 2910
+   },
+   "image": "featured-items/20-wings-for-20.webp",
+   "badge": null,
+   "categories": [
+    "featured-items"
+   ]
+  },
+  "chicken-fingerz-zax-packz": {
+   "slug": "chicken-fingerz-zax-packz",
+   "section": "family-meals",
+   "name": "Chicken Fingerz™ Zax Packz",
+   "price": 36.69,
+   "calories": {
+    "min": 3970,
+    "max": 3970
+   },
+   "image": "zax-packz/chicken-fingerz-zax-packz.webp",
+   "badge": null,
+   "categories": [
+    "featured-items",
+    "exclusive-offers-limited-time-items",
+    "zax-packz"
+   ]
+  },
+  "big-zax-snak-meal": {
+   "slug": "big-zax-snak-meal",
+   "section": "chicken-fingers",
+   "name": "Big Zax Snak® Meal",
+   "price": 10.49,
+   "calories": {
+    "min": 960,
+    "max": 1390
+   },
+   "image": "fingerz-and-wings-meals/big-zax-snak-meal.webp",
+   "badge": null,
+   "categories": [
+    "featured-items",
+    "fingerz-wings-meals"
+   ]
+  },
+  "chicken-bacon-ranch-loaded-fries": {
+   "slug": "chicken-bacon-ranch-loaded-fries",
+   "section": "sides",
+   "name": "Chicken Bacon Ranch Loaded Fries",
+   "price": 10.79,
+   "calories": {
+    "min": 1310,
+    "max": 1310
+   },
+   "image": "sides-fingerz-wings-and-extras/chicken-bacon-ranch-loaded-fries.webp",
+   "badge": null,
+   "categories": [
+    "featured-items",
+    "sides-fingerz-wings-extras"
+   ]
+  },
+  "chicken-fajita-quesadilla": {
+   "slug": "chicken-fajita-quesadilla",
+   "section": "sides",
+   "name": "Chicken Fajita Quesadilla",
+   "price": 12.29,
+   "calories": {
+    "min": 1040,
+    "max": 1370
+   },
+   "image": "sides-fingerz-wings-and-extras/chicken-fajita-quesadilla.webp",
+   "badge": null,
+   "categories": [
+    "featured-items",
+    "exclusive-offers-limited-time-items",
+    "sides-fingerz-wings-extras"
+   ]
+  },
+  "chicken-bacon-ranch-quesadilla": {
+   "slug": "chicken-bacon-ranch-quesadilla",
+   "section": "sides",
+   "name": "Chicken Bacon Ranch Quesadilla",
+   "price": 12.29,
+   "calories": {
+    "min": 1070,
+    "max": 1400
+   },
+   "image": "sides-fingerz-wings-and-extras/chicken-bacon-ranch-quesadilla.webp",
+   "badge": null,
+   "categories": [
+    "featured-items",
+    "exclusive-offers-limited-time-items",
+    "sides-fingerz-wings-extras"
+   ]
+  },
+  "3-nibblerz": {
+   "slug": "3-nibblerz",
+   "section": "sandwiches",
+   "name": "3 Nibblerz®",
+   "price": 10.79,
+   "calories": {
+    "min": 1000,
+    "max": 1660
+   },
+   "image": "sandwich-meals/3-nibblerz.webp",
+   "badge": null,
+   "categories": [
+    "featured-items",
+    "sandwich-meals"
+   ]
+  },
+  "dry-rub-wings-things-meal": {
+   "slug": "dry-rub-wings-things-meal",
+   "section": "specials",
+   "name": "Dry Rub Wings & Things Meal",
+   "price": 13.09,
+   "calories": {
+    "min": 1440,
+    "max": 1950
+   },
+   "image": "featured-items/lemon-pepper-wings-and-things-meal.webp",
+   "badge": null,
+   "categories": [
+    "featured-items",
+    "exclusive-offers-limited-time-items"
+   ]
+  },
+  "dry-rub-traditional-wings-meal": {
+   "slug": "dry-rub-traditional-wings-meal",
+   "section": "specials",
+   "name": "Dry Rub Traditional Wings Meal",
+   "price": 13.59,
+   "calories": {
+    "min": 1070,
+    "max": 1670
+   },
+   "image": "featured-items/dry-rub-traditional-wings-meal.webp",
+   "badge": null,
+   "categories": [
+    "featured-items"
+   ]
+  },
+  "dry-rub-chicken-finger-plate": {
+   "slug": "dry-rub-chicken-finger-plate",
+   "section": "specials",
+   "name": "Dry Rub Chicken Finger Plate",
+   "price": 12.79,
+   "calories": {
+    "min": 1260,
+    "max": 1640
+   },
+   "image": "featured-items/dry-rub-chicken-finger-plate.webp",
+   "badge": null,
+   "categories": [
+    "featured-items"
+   ]
+  },
+  "lemon-pepper-traditional-wings-meal": {
+   "slug": "lemon-pepper-traditional-wings-meal",
+   "section": "specials",
+   "name": "Lemon Pepper Traditional Wings Meal",
+   "price": 13.59,
+   "calories": {
+    "min": 1030,
+    "max": 1360
+   },
+   "image": "exclusive-offers-and-limited-time-items/lemon-pepper-traditional-wings-meal.webp",
+   "badge": null,
+   "categories": [
+    "exclusive-offers-limited-time-items"
+   ]
+  },
+  "lemon-pepper-chicken-finger-plate": {
+   "slug": "lemon-pepper-chicken-finger-plate",
+   "section": "specials",
+   "name": "Lemon Pepper Chicken Finger Plate",
+   "price": 12.79,
+   "calories": {
+    "min": 1260,
+    "max": 1590
+   },
+   "image": "exclusive-offers-and-limited-time-items/lemon-pepper-chicken-finger-plate.webp",
+   "badge": null,
+   "categories": [
+    "exclusive-offers-limited-time-items"
+   ]
+  },
+  "boneless-wings-zax-packz": {
+   "slug": "boneless-wings-zax-packz",
+   "section": "family-meals",
+   "name": "Boneless Wings Zax Packz",
+   "price": 36.69,
+   "calories": {
+    "min": 4630,
+    "max": 5200
+   },
+   "image": "zax-packz/boneless-wings-zax-packz.webp",
+   "badge": null,
+   "categories": [
+    "exclusive-offers-limited-time-items",
+    "zax-packz"
+   ]
+  },
+  "chicken-fingerz-tater-chips-zax-packz": {
+   "slug": "chicken-fingerz-tater-chips-zax-packz",
+   "section": "family-meals",
+   "name": "Chicken Fingerz™ & Tater Chips Zax Packz",
+   "price": 36.69,
+   "calories": {
+    "min": 3750,
+    "max": 4360
+   },
+   "image": "zax-packz/chicken-fingerz-and-tater-chips-zax-packz.webp",
+   "badge": null,
+   "categories": [
+    "exclusive-offers-limited-time-items",
+    "zax-packz",
+    "platters"
+   ]
+  },
+  "boneless-wings-zax-packz-with-tater-chips": {
+   "slug": "boneless-wings-zax-packz-with-tater-chips",
+   "section": "family-meals",
+   "name": "Boneless Wings Zax Packz with Tater Chips",
+   "price": 36.69,
+   "calories": {
+    "min": 4410,
+    "max": 4980
+   },
+   "image": "zax-packz/boneless-wings-zax-packz-with-tater-chips.webp",
+   "badge": null,
+   "categories": [
+    "exclusive-offers-limited-time-items",
+    "zax-packz",
+    "platters"
+   ]
+  },
+  "wings-things-meal": {
+   "slug": "wings-things-meal",
+   "section": "chicken-fingers",
+   "name": "Wings & Things Meal",
+   "price": 13.09,
+   "calories": {
+    "min": 1480,
+    "max": 2050
+   },
+   "image": "fingerz-and-wings-meals/wings-and-things-meal.webp",
+   "badge": null,
+   "categories": [
+    "fingerz-wings-meals"
+   ]
+  },
+  "chicken-finger-plate": {
+   "slug": "chicken-finger-plate",
+   "section": "chicken-fingers",
+   "name": "Chicken Finger Plate",
+   "price": 11.79,
+   "calories": {
+    "min": 1190,
+    "max": 2090
+   },
+   "image": "fingerz-and-wings-meals/chicken-finger-plate.webp",
+   "badge": null,
+   "categories": [
+    "fingerz-wings-meals"
+   ]
+  },
+  "boneless-wings-meal": {
+   "slug": "boneless-wings-meal",
+   "section": "chicken-fingers",
+   "name": "Boneless Wings Meal",
+   "price": 10.29,
+   "calories": {
+    "min": 1010,
+    "max": 1680
+   },
+   "image": "fingerz-and-wings-meals/great-8-boneless-wings-meal.webp",
+   "badge": null,
+   "categories": [
+    "fingerz-wings-meals"
+   ]
+  },
+  "traditional-wings-meal": {
+   "slug": "traditional-wings-meal",
+   "section": "chicken-fingers",
+   "name": "Traditional Wings Meal",
+   "price": 13.59,
+   "calories": {
+    "min": 1070,
+    "max": 1670
+   },
+   "image": "fingerz-and-wings-meals/traditional-wings-meal.webp",
+   "badge": null,
+   "categories": [
+    "fingerz-wings-meals"
+   ]
+  },
+  "kickin-chicken-sandwich": {
+   "slug": "kickin-chicken-sandwich",
+   "section": "sandwiches",
+   "name": "Kickin Chicken Sandwich",
+   "price": 10.49,
+   "calories": {
+    "min": 730,
+    "max": 1390
+   },
+   "image": "sandwich-meals/kickin-chicken-sandwich.webp",
+   "badge": null,
+   "categories": [
+    "sandwich-meals"
+   ]
+  },
+  "zaxbys-signature-sandwich": {
+   "slug": "zaxbys-signature-sandwich",
+   "section": "sandwiches",
+   "name": "Zaxbys™ Signature Sandwich",
+   "price": 11.09,
+   "calories": {
+    "min": 730,
+    "max": 1390
+   },
+   "image": "sandwich-meals/zaxbys-signature-sandwich.webp",
+   "badge": null,
+   "categories": [
+    "sandwich-meals"
+   ]
+  },
+  "zaxbys-spicy-signature-sandwich": {
+   "slug": "zaxbys-spicy-signature-sandwich",
+   "section": "sandwiches",
+   "name": "Zaxbys™ Spicy Signature Sandwich",
+   "price": 11.09,
+   "calories": {
+    "min": 740,
+    "max": 1400
+   },
+   "image": "sandwich-meals/zaxbys-spicy-signature-sandwich.webp",
+   "badge": null,
+   "categories": [
+    "sandwich-meals"
+   ]
+  },
+  "grilled-chicken-sandwich": {
+   "slug": "grilled-chicken-sandwich",
+   "section": "sandwiches",
+   "name": "Grilled Chicken Sandwich",
+   "price": 11.19,
+   "calories": {
+    "min": 480,
+    "max": 1130
+   },
+   "image": "sandwich-meals/grilled-chicken-sandwich.webp",
+   "badge": null,
+   "categories": [
+    "sandwich-meals"
+   ]
+  },
+  "asian-zensation-zalad": {
+   "slug": "asian-zensation-zalad",
+   "section": "salads-menu",
+   "name": "Asian Zensation Zalad™",
+   "price": 12.99,
+   "calories": {
+    "min": 530,
+    "max": 640
+   },
+   "image": "zalads/asian-zensation-zalad.webp",
+   "badge": null,
+   "categories": [
+    "zalads"
+   ]
+  },
+  "blue-zalad": {
+   "slug": "blue-zalad",
+   "section": "salads-menu",
+   "name": "Blue Zalad",
+   "price": 12.39,
+   "calories": {
+    "min": 510,
+    "max": 680
+   },
+   "image": "zalads/blue-zalad.webp",
+   "badge": null,
+   "categories": [
+    "zalads"
+   ]
+  },
+  "the-cobb-zalad": {
+   "slug": "the-cobb-zalad",
+   "section": "salads-menu",
+   "name": "The Cobb Zalad®",
+   "price": 12.69,
+   "calories": {
+    "min": 530,
+    "max": 820
+   },
+   "image": "zalads/the-cobb-zalad.webp",
+   "badge": null,
+   "categories": [
+    "zalads"
+   ]
+  },
+  "the-house-zalad": {
+   "slug": "the-house-zalad",
+   "section": "salads-menu",
+   "name": "The House Zalad®",
+   "price": 12.39,
+   "calories": {
+    "min": 410,
+    "max": 700
+   },
+   "image": "zalads/the-house-zalad.webp",
+   "badge": null,
+   "categories": [
+    "zalads"
+   ]
+  },
+  "veggie-egg-rolls": {
+   "slug": "veggie-egg-rolls",
+   "section": "sides",
+   "name": "Veggie Egg Rolls",
+   "price": 4.79,
+   "calories": {
+    "min": 370,
+    "max": 370
+   },
+   "image": "sides-fingerz-wings-and-extras/veggie-egg-rolls.webp",
+   "badge": null,
+   "categories": [
+    "sides-fingerz-wings-extras"
+   ]
+  },
+  "2-nibblerz": {
+   "slug": "2-nibblerz",
+   "section": "sides",
+   "name": "2 Nibblerz®",
+   "price": 4,
+   "calories": {
+    "min": 660,
+    "max": 660
+   },
+   "image": "sides-fingerz-wings-and-extras/2-nibblerz.webp",
+   "badge": null,
+   "categories": [
+    "sides-fingerz-wings-extras"
+   ]
+  },
+  "fried-white-cheddar-bites": {
+   "slug": "fried-white-cheddar-bites",
+   "section": "sides",
+   "name": "Fried White Cheddar Bites",
+   "price": 6.39,
+   "calories": {
+    "min": 890,
+    "max": 890
+   },
+   "image": "sides-fingerz-wings-and-extras/fried-white-cheddar-bites.webp",
+   "badge": null,
+   "categories": [
+    "sides-fingerz-wings-extras"
+   ]
+  },
+  "fried-pickles": {
+   "slug": "fried-pickles",
+   "section": "sides",
+   "name": "Fried Pickles",
+   "price": 6.39,
+   "calories": {
+    "min": 800,
+    "max": 800
+   },
+   "image": "sides-fingerz-wings-and-extras/fried-pickles.webp",
+   "badge": null,
+   "categories": [
+    "sides-fingerz-wings-extras"
+   ]
+  },
+  "chicken-fingerz": {
+   "slug": "chicken-fingerz",
+   "section": "sides",
+   "name": "Chicken Fingerz™",
+   "price": 9.39,
+   "calories": {
+    "min": 660,
+    "max": 2620
+   },
+   "image": "sides-fingerz-wings-and-extras/chicken-fingerz.webp",
+   "badge": null,
+   "categories": [
+    "sides-fingerz-wings-extras"
+   ]
+  },
+  "boneless-wings": {
+   "slug": "boneless-wings",
+   "section": "sides",
+   "name": "Boneless Wings",
+   "price": 7.69,
+   "calories": {
+    "min": 530,
+    "max": 2050
+   },
+   "image": "sides-fingerz-wings-and-extras/boneless-wings.webp",
+   "badge": null,
+   "categories": [
+    "sides-fingerz-wings-extras"
+   ]
+  },
+  "traditional-wings": {
+   "slug": "traditional-wings",
+   "section": "sides",
+   "name": "Traditional Wings",
+   "price": 9.99,
+   "calories": {
+    "min": 580,
+    "max": 2290
+   },
+   "image": "sides-fingerz-wings-and-extras/traditional-wings.webp",
+   "badge": null,
+   "categories": [
+    "sides-fingerz-wings-extras"
+   ]
+  },
+  "crinkle-fries": {
+   "slug": "crinkle-fries",
+   "section": "sides",
+   "name": "Crinkle Fries",
+   "price": 2.69,
+   "calories": {
+    "min": 330,
+    "max": 850
+   },
+   "image": "sides-fingerz-wings-and-extras/crinkle-fries.webp",
+   "badge": null,
+   "categories": [
+    "sides-fingerz-wings-extras"
+   ]
+  },
+  "coleslaw-cup": {
+   "slug": "coleslaw-cup",
+   "section": "sides",
+   "name": "Coleslaw - Cup",
+   "price": 0.99,
+   "calories": {
+    "min": 140,
+    "max": 140
+   },
+   "image": "sides-fingerz-wings-and-extras/coleslaw-cup.webp",
+   "badge": null,
+   "categories": [
+    "sides-fingerz-wings-extras"
+   ]
+  },
+  "asian-slaw": {
+   "slug": "asian-slaw",
+   "section": "sides",
+   "name": "Asian Slaw",
+   "price": 1.79,
+   "calories": {
+    "min": 100,
+    "max": 100
+   },
+   "image": "sides-fingerz-wings-and-extras/asian-slaw.webp",
+   "badge": null,
+   "categories": [
+    "sides-fingerz-wings-extras"
+   ]
+  },
+  "basket-of-texas-toast": {
+   "slug": "basket-of-texas-toast",
+   "section": "sides",
+   "name": "Basket of Texas Toast",
+   "price": 2.69,
+   "calories": {
+    "min": 450,
+    "max": 450
+   },
+   "image": "sides-fingerz-wings-and-extras/basket-of-texas-toast.webp",
+   "badge": null,
+   "categories": [
+    "sides-fingerz-wings-extras"
+   ]
+  },
+  "extra-chicken-finger": {
+   "slug": "extra-chicken-finger",
+   "section": "sides",
+   "name": "Extra Chicken Finger",
+   "price": 1.69,
+   "calories": {
+    "min": 100,
+    "max": 130
+   },
+   "image": "sides-fingerz-wings-and-extras/extra-chicken-finger.webp",
+   "badge": null,
+   "categories": [
+    "sides-fingerz-wings-extras"
+   ]
+  },
+  "the-nibbler": {
+   "slug": "the-nibbler",
+   "section": "sides",
+   "name": "The Nibbler",
+   "price": 2.89,
+   "calories": {
+    "min": 330,
+    "max": 330
+   },
+   "image": "sides-fingerz-wings-and-extras/the-nibbler.webp",
+   "badge": null,
+   "categories": [
+    "sides-fingerz-wings-extras"
+   ]
+  },
+  "birthday-cake-milkshake": {
+   "slug": "birthday-cake-milkshake",
+   "section": "desserts",
+   "name": "Birthday Cake Milkshake",
+   "price": 4.99,
+   "calories": {
+    "min": 730,
+    "max": 730
+   },
+   "image": "treats/birthday-cake-milkshake.webp",
+   "badge": null,
+   "categories": [
+    "treats"
+   ]
+  },
+  "chocolate-milkshake": {
+   "slug": "chocolate-milkshake",
+   "section": "desserts",
+   "name": "Chocolate Milkshake",
+   "price": 4.99,
+   "calories": {
+    "min": 670,
+    "max": 670
+   },
+   "image": "treats/chocolate-milkshake.webp",
+   "badge": null,
+   "categories": [
+    "treats"
+   ]
+  },
+  "vanilla-milkshake": {
+   "slug": "vanilla-milkshake",
+   "section": "desserts",
+   "name": "Vanilla Milkshake",
+   "price": 4.99,
+   "calories": {
+    "min": 570,
+    "max": 570
+   },
+   "image": "treats/vanilla-milkshake.webp",
+   "badge": null,
+   "categories": [
+    "treats"
+   ]
+  },
+  "strawberry-milkshake": {
+   "slug": "strawberry-milkshake",
+   "section": "desserts",
+   "name": "Strawberry Milkshake",
+   "price": 4.99,
+   "calories": {
+    "min": 680,
+    "max": 680
+   },
+   "image": "treats/strawberry-milkshake.webp",
+   "badge": null,
+   "categories": [
+    "treats"
+   ]
+  },
+  "fried-cheesecake-bites-with-strawberry-sauce": {
+   "slug": "fried-cheesecake-bites-with-strawberry-sauce",
+   "section": "desserts",
+   "name": "Fried Cheesecake Bites with Strawberry Sauce",
+   "price": 4.99,
+   "calories": {
+    "min": 700,
+    "max": 700
+   },
+   "image": "treats/fried-cheesecake-bites-with-strawberry-sauce.webp",
+   "badge": null,
+   "categories": [
+    "treats"
+   ]
+  },
+  "chocolate-chip-cookies": {
+   "slug": "chocolate-chip-cookies",
+   "section": "desserts",
+   "name": "Chocolate Chip Cookies",
+   "price": 2.69,
+   "calories": {
+    "min": 170,
+    "max": 500
+   },
+   "image": "treats/chocolate-chip-cookies.webp",
+   "badge": null,
+   "categories": [
+    "treats"
+   ]
+  },
+  "chicken-fingerz-kids-meals": {
+   "slug": "chicken-fingerz-kids-meals",
+   "section": "kids-meals",
+   "name": "Chicken Fingerz™",
+   "price": 6.39,
+   "calories": {
+    "min": 700,
+    "max": 810
+   },
+   "image": "kids-meals/chicken-fingerz.webp",
+   "badge": null,
+   "categories": [
+    "kids-meals"
+   ]
+  },
+  "grilled-cheese": {
+   "slug": "grilled-cheese",
+   "section": "kids-meals",
+   "name": "Grilled Cheese",
+   "price": 6.19,
+   "calories": {
+    "min": 730,
+    "max": 840
+   },
+   "image": "kids-meals/grilled-cheese.webp",
+   "badge": null,
+   "categories": [
+    "kids-meals"
+   ]
+  },
+  "extra-sauce": {
+   "slug": "extra-sauce",
+   "section": "sauces",
+   "name": "Extra Sauce",
+   "price": 0.25,
+   "calories": {
+    "min": 20,
+    "max": 190
+   },
+   "image": "sauces-and-dressings/extra-sauce.webp",
+   "badge": null,
+   "categories": [
+    "sauces-dressings"
+   ]
+  },
+  "extra-dressing": {
+   "slug": "extra-dressing",
+   "section": "sauces",
+   "name": "Extra Dressing",
+   "price": 0.25,
+   "calories": {
+    "min": 35,
+    "max": 180
+   },
+   "image": "sauces-and-dressings/extra-dressing.webp",
+   "badge": null,
+   "categories": [
+    "sauces-dressings"
+   ]
+  },
+  "extra-dry-rub": {
+   "slug": "extra-dry-rub",
+   "section": "sauces",
+   "name": "Extra Dry Rub",
+   "price": 0.25,
+   "calories": {
+    "min": 40,
+    "max": 45
+   },
+   "image": "sauces-and-dressings/extra-dry-rub.webp",
+   "badge": null,
+   "categories": [
+    "sauces-dressings"
+   ]
+  },
+  "extra-sauce-8-oz": {
+   "slug": "extra-sauce-8-oz",
+   "section": "sauces",
+   "name": "Extra Sauce - 8 oz",
+   "price": 1.5,
+   "calories": {
+    "min": 120,
+    "max": 1040
+   },
+   "image": "sauces-and-dressings/extra-sauce.webp",
+   "badge": null,
+   "categories": [
+    "sauces-dressings",
+    "sides-desserts-sauces-drinks"
+   ]
+  },
+  "zax-sauce-16-oz": {
+   "slug": "zax-sauce-16-oz",
+   "section": "sauces",
+   "name": "Zax Sauce® – 16 OZ",
+   "price": 4.99,
+   "calories": {
+    "min": 1920,
+    "max": 1920
+   },
+   "image": "sauces-and-dressings/zax-sauce-16-oz.webp",
+   "badge": null,
+   "categories": [
+    "sauces-dressings",
+    "sides-desserts-sauces-drinks"
+   ]
+  },
+  "drink": {
+   "slug": "drink",
+   "section": "drinks-menu",
+   "name": "Drink",
+   "price": 2.79,
+   "calories": {
+    "min": 0,
+    "max": 650
+   },
+   "image": "drinks/drink.webp",
+   "badge": null,
+   "categories": [
+    "drinks"
+   ]
+  },
+  "frozen-lemonade": {
+   "slug": "frozen-lemonade",
+   "section": "drinks-menu",
+   "name": "Frozen Lemonade",
+   "price": 3.39,
+   "calories": {
+    "min": 310,
+    "max": 310
+   },
+   "image": "drinks/frozen-lemonade.webp",
+   "badge": null,
+   "categories": [
+    "drinks"
+   ]
+  },
+  "frozen-strawberry-lemonade": {
+   "slug": "frozen-strawberry-lemonade",
+   "section": "drinks-menu",
+   "name": "Frozen Strawberry Lemonade",
+   "price": 3.39,
+   "calories": {
+    "min": 400,
+    "max": 400
+   },
+   "image": "drinks/frozen-strawberry-lemonade.webp",
+   "badge": null,
+   "categories": [
+    "drinks"
+   ]
+  },
+  "handcrafted-lemonade": {
+   "slug": "handcrafted-lemonade",
+   "section": "drinks-menu",
+   "name": "Handcrafted Lemonade",
+   "price": 3.79,
+   "calories": {
+    "min": 350,
+    "max": 700
+   },
+   "image": "drinks/handcrafted-lemonade.webp",
+   "badge": null,
+   "categories": [
+    "drinks"
+   ]
+  },
+  "handcrafted-lemonade-iced-tea": {
+   "slug": "handcrafted-lemonade-iced-tea",
+   "section": "drinks-menu",
+   "name": "Handcrafted Lemonade + Iced Tea",
+   "price": 3.79,
+   "calories": {
+    "min": 170,
+    "max": 620
+   },
+   "image": "drinks/handcrafted-lemonade-iced-tea.webp",
+   "badge": null,
+   "categories": [
+    "drinks"
+   ]
+  },
+  "handcrafted-strawberry-lemonade": {
+   "slug": "handcrafted-strawberry-lemonade",
+   "section": "drinks-menu",
+   "name": "Handcrafted Strawberry Lemonade",
+   "price": 3.79,
+   "calories": {
+    "min": 430,
+    "max": 850
+   },
+   "image": "drinks/handcrafted-strawberry-lemonade.webp",
+   "badge": null,
+   "categories": [
+    "drinks"
+   ]
+  },
+  "handcrafted-peach-sweet-tea": {
+   "slug": "handcrafted-peach-sweet-tea",
+   "section": "drinks-menu",
+   "name": "Handcrafted Peach Sweet Tea",
+   "price": 3.79,
+   "calories": {
+    "min": 340,
+    "max": 690
+   },
+   "image": "drinks/handcrafted-peach-sweet-tea.webp",
+   "badge": null,
+   "categories": [
+    "drinks"
+   ]
+  },
+  "kids-drink": {
+   "slug": "kids-drink",
+   "section": "drinks-menu",
+   "name": "Kids Drink",
+   "price": 1.09,
+   "calories": {
+    "min": 0,
+    "max": 200
+   },
+   "image": "drinks/kids-drink.webp",
+   "badge": null,
+   "categories": [
+    "drinks"
+   ]
+  },
+  "milk": {
+   "slug": "milk",
+   "section": "drinks-menu",
+   "name": "Milk",
+   "price": 1.49,
+   "calories": {
+    "min": 110,
+    "max": 160
+   },
+   "image": "drinks/milk.webp",
+   "badge": null,
+   "categories": [
+    "drinks"
+   ]
+  },
+  "apple-juice": {
+   "slug": "apple-juice",
+   "section": "drinks-menu",
+   "name": "Apple Juice",
+   "price": 1.49,
+   "calories": {
+    "min": 35,
+    "max": 35
+   },
+   "image": "drinks/apple-juice.webp",
+   "badge": null,
+   "categories": [
+    "drinks"
+   ]
+  },
+  "gallon-of-tea": {
+   "slug": "gallon-of-tea",
+   "section": "drinks-menu",
+   "name": "Gallon of Tea",
+   "price": 6.99,
+   "calories": {
+    "min": 0,
+    "max": 1750
+   },
+   "image": "drinks/gallon-of-tea.webp",
+   "badge": null,
+   "categories": [
+    "drinks",
+    "sides-desserts-sauces-drinks"
+   ]
+  },
+  "gallon-of-lemonade": {
+   "slug": "gallon-of-lemonade",
+   "section": "drinks-menu",
+   "name": "Gallon of Lemonade",
+   "price": 14.99,
+   "calories": {
+    "min": 2240,
+    "max": 2240
+   },
+   "image": "drinks/gallon-of-lemonade.webp",
+   "badge": null,
+   "categories": [
+    "drinks",
+    "sides-desserts-sauces-drinks"
+   ]
+  },
+  "bottle-water": {
+   "slug": "bottle-water",
+   "section": "drinks-menu",
+   "name": "Bottle Water",
+   "price": 2.59,
+   "calories": null,
+   "image": "drinks/bottle-water.webp",
+   "badge": null,
+   "categories": [
+    "drinks",
+    "sides-desserts-sauces-drinks"
+   ]
+  },
+  "chicken-fingerz-zax-pack-w-gallon-of-tea": {
+   "slug": "chicken-fingerz-zax-pack-w-gallon-of-tea",
+   "section": "family-meals",
+   "name": "Chicken Fingerz Zax Pack w/ Gallon of Tea",
+   "price": 40,
+   "calories": {
+    "min": 5720,
+    "max": 5720
+   },
+   "image": "zax-packz/chicken-fingerz-zax-pack-w-gallon-of-tea.webp",
+   "badge": null,
+   "categories": [
+    "zax-packz",
+    "platters",
+    "catering-bundles"
+   ]
+  },
+  "boneless-wingz-zax-pack-w-gallon-of-tea": {
+   "slug": "boneless-wingz-zax-pack-w-gallon-of-tea",
+   "section": "family-meals",
+   "name": "Boneless Wingz Zax Pack w/ Gallon of Tea",
+   "price": 40,
+   "calories": {
+    "min": 6380,
+    "max": 6950
+   },
+   "image": "zax-packz/boneless-wingz-zax-pack-w-gallon-of-tea.webp",
+   "badge": null,
+   "categories": [
+    "zax-packz",
+    "platters",
+    "catering-bundles"
+   ]
+  },
+  "chicken-fingerz-platter": {
+   "slug": "chicken-fingerz-platter",
+   "section": "catering-menu",
+   "name": "Chicken Fingerz™ Platter",
+   "price": 65.99,
+   "calories": {
+    "min": 4920,
+    "max": 7900
+   },
+   "image": "feed-a-crowd/platters/chicken-fingerz-platter.webp",
+   "badge": null,
+   "categories": [
+    "platters"
+   ]
+  },
+  "sauced-fingerz-platter": {
+   "slug": "sauced-fingerz-platter",
+   "section": "catering-menu",
+   "name": "Sauced Fingerz™ Platter",
+   "price": 70.99,
+   "calories": {
+    "min": 5030,
+    "max": 6060
+   },
+   "image": "feed-a-crowd/platters/sauced-fingerz-platter.webp",
+   "badge": null,
+   "categories": [
+    "platters"
+   ]
+  },
+  "boneless-wings-platter": {
+   "slug": "boneless-wings-platter",
+   "section": "catering-menu",
+   "name": "Boneless Wings Platter",
+   "price": 59.99,
+   "calories": {
+    "min": 4940,
+    "max": 6050
+   },
+   "image": "feed-a-crowd/platters/boneless-wings-platter.webp",
+   "badge": null,
+   "categories": [
+    "platters"
+   ]
+  },
+  "traditional-wings-platter": {
+   "slug": "traditional-wings-platter",
+   "section": "catering-menu",
+   "name": "Traditional Wings Platter",
+   "price": 69.99,
+   "calories": {
+    "min": 4150,
+    "max": 4840
+   },
+   "image": "featured-items/20-wings-for-20.webp",
+   "badge": null,
+   "categories": [
+    "platters"
+   ]
+  },
+  "chicken-fingerz-and-traditional-wings-zampler-platter": {
+   "slug": "chicken-fingerz-and-traditional-wings-zampler-platter",
+   "section": "catering-menu",
+   "name": "Chicken Fingerz™ and Traditional Wings Zampler Platter",
+   "price": 67.99,
+   "calories": {
+    "min": 5550,
+    "max": 6640
+   },
+   "image": "feed-a-crowd/platters/chicken-fingerz-and-traditional-wings-zampler-platter.webp",
+   "badge": null,
+   "categories": [
+    "platters"
+   ]
+  },
+  "chicken-fingerz-and-boneless-wings-zampler-platter": {
+   "slug": "chicken-fingerz-and-boneless-wings-zampler-platter",
+   "section": "catering-menu",
+   "name": "Chicken Fingerz™ and Boneless Wings Zampler Platter",
+   "price": 65.99,
+   "calories": {
+    "min": 600,
+    "max": 7030
+   },
+   "image": "feed-a-crowd/platters/chicken-fingerz-and-boneless-wings-zampler-platter.webp",
+   "badge": null,
+   "categories": [
+    "platters"
+   ]
+  },
+  "nibblerz-platter": {
+   "slug": "nibblerz-platter",
+   "section": "catering-menu",
+   "name": "Nibblerz Platter",
+   "price": 54.99,
+   "calories": {
+    "min": 6500,
+    "max": 6500
+   },
+   "image": "feed-a-crowd/platters/nibblerz-platter.webp",
+   "badge": null,
+   "categories": [
+    "platters"
+   ]
+  },
+  "tater-chips-platter": {
+   "slug": "tater-chips-platter",
+   "section": "catering-menu",
+   "name": "Tater Chips Platter",
+   "price": 29.99,
+   "calories": {
+    "min": 7690,
+    "max": 7690
+   },
+   "image": "feed-a-crowd/platters/tater-chips-platter.webp",
+   "badge": null,
+   "categories": [
+    "platters",
+    "sides-desserts-sauces-drinks"
+   ]
+  },
+  "texas-toast-platter": {
+   "slug": "texas-toast-platter",
+   "section": "catering-menu",
+   "name": "Texas Toast Platter",
+   "price": 15.99,
+   "calories": {
+    "min": 1510,
+    "max": 1510
+   },
+   "image": "feed-a-crowd/platters/texas-toast-platter.webp",
+   "badge": null,
+   "categories": [
+    "platters",
+    "sides-desserts-sauces-drinks"
+   ]
+  },
+  "sauce-the-hallz-bundle": {
+   "slug": "sauce-the-hallz-bundle",
+   "section": "catering-menu",
+   "name": "Sauce The Hallz Bundle",
+   "price": 129.99,
+   "calories": {
+    "min": 11060,
+    "max": 16650
+   },
+   "image": "feed-a-crowd/catering-bundles/sauce-the-hallz-bundle.webp",
+   "badge": null,
+   "categories": [
+    "catering-bundles"
+   ]
+  },
+  "3-fingers-boxed-lunch-w-bottled-water": {
+   "slug": "3-fingers-boxed-lunch-w-bottled-water",
+   "section": "catering-menu",
+   "name": "3 Fingers Boxed Lunch w/ Bottled Water",
+   "price": 9.99,
+   "calories": {
+    "min": 1440,
+    "max": 1650
+   },
+   "image": "feed-a-crowd/catering-bundles/3-fingers-boxed-lunch-w-bottled-water.webp",
+   "badge": null,
+   "categories": [
+    "catering-bundles",
+    "boxed-lunches"
+   ]
+  },
+  "signature-sandwich-boxed-lunch-w-bottled-water": {
+   "slug": "signature-sandwich-boxed-lunch-w-bottled-water",
+   "section": "catering-menu",
+   "name": "Signature Sandwich Boxed Lunch w/ Bottled Water",
+   "price": 9.99,
+   "calories": {
+    "min": 830,
+    "max": 1320
+   },
+   "image": "feed-a-crowd/catering-bundles/signature-sandwich-boxed-lunch-w-bottled-water.webp",
+   "badge": null,
+   "categories": [
+    "catering-bundles",
+    "boxed-lunches"
+   ]
+  },
+  "asian-zensation-zalad-platter": {
+   "slug": "asian-zensation-zalad-platter",
+   "section": "catering-menu",
+   "name": "Asian Zensation Zalad™ Platter",
+   "price": 76.1,
+   "calories": {
+    "min": 4660,
+    "max": 5300
+   },
+   "image": "feed-a-crowd/zalad-platters/asian-zensation-zalad-platter.webp",
+   "badge": null,
+   "categories": [
+    "zalad-platters"
+   ]
+  },
+  "house-zalad-platter": {
+   "slug": "house-zalad-platter",
+   "section": "catering-menu",
+   "name": "House Zalad Platter",
+   "price": 69.99,
+   "calories": {
+    "min": 4150,
+    "max": 5010
+   },
+   "image": "feed-a-crowd/zalad-platters/house-zalad-platter.webp",
+   "badge": null,
+   "categories": [
+    "zalad-platters"
+   ]
+  },
+  "cobb-zalad-platter": {
+   "slug": "cobb-zalad-platter",
+   "section": "catering-menu",
+   "name": "Cobb Zalad Platter",
+   "price": 74.99,
+   "calories": {
+    "min": 4950,
+    "max": 5810
+   },
+   "image": "feed-a-crowd/zalad-platters/cobb-zalad-platter.webp",
+   "badge": null,
+   "categories": [
+    "zalad-platters"
+   ]
+  },
+  "garden-zalad-platter": {
+   "slug": "garden-zalad-platter",
+   "section": "catering-menu",
+   "name": "Garden Zalad Platter",
+   "price": 59.99,
+   "calories": {
+    "min": 3260,
+    "max": 3260
+   },
+   "image": "feed-a-crowd/zalad-platters/garden-zalad-platter.webp",
+   "badge": null,
+   "categories": [
+    "zalad-platters"
+   ]
+  },
+  "zaxby-s-signature-sandwich-boxed-lunch": {
+   "slug": "zaxby-s-signature-sandwich-boxed-lunch",
+   "section": "catering-menu",
+   "name": "Zaxby's® Signature Sandwich Boxed Lunch",
+   "price": 6.49,
+   "calories": {
+    "min": 1440,
+    "max": 1650
+   },
+   "image": "feed-a-crowd/boxed-lunches/zaxbys-signature-sandwich-boxed-lunch.webp",
+   "badge": null,
+   "categories": [
+    "boxed-lunches"
+   ]
+  },
+  "grilled-chicken-sandwich-boxed-lunch": {
+   "slug": "grilled-chicken-sandwich-boxed-lunch",
+   "section": "catering-menu",
+   "name": "Grilled Chicken Sandwich Boxed Lunch",
+   "price": 6.49,
+   "calories": {
+    "min": 970,
+    "max": 1180
+   },
+   "image": "feed-a-crowd/boxed-lunches/grilled-chicken-sandwich-boxed-lunch.webp",
+   "badge": null,
+   "categories": [
+    "boxed-lunches"
+   ]
+  },
+  "fingerz-boxed-lunch": {
+   "slug": "fingerz-boxed-lunch",
+   "section": "catering-menu",
+   "name": "Fingerz™ Boxed Lunch",
+   "price": 4.99,
+   "calories": {
+    "min": 830,
+    "max": 1320
+   },
+   "image": "feed-a-crowd/boxed-lunches/fingerz-boxed-lunch.webp",
+   "badge": null,
+   "categories": [
+    "boxed-lunches"
+   ]
+  },
+  "nibbler-boxed-lunch": {
+   "slug": "nibbler-boxed-lunch",
+   "section": "catering-menu",
+   "name": "Nibbler Boxed Lunch",
+   "price": 5.99,
+   "calories": {
+    "min": 1130,
+    "max": 1340
+   },
+   "image": "feed-a-crowd/boxed-lunches/nibbler-boxed-lunch.webp",
+   "badge": null,
+   "categories": [
+    "boxed-lunches"
+   ]
+  },
+  "boneless-wings-boxed-lunch": {
+   "slug": "boneless-wings-boxed-lunch",
+   "section": "catering-menu",
+   "name": "Boneless Wings Boxed Lunch",
+   "price": 6.99,
+   "calories": {
+    "min": 790,
+    "max": 1260
+   },
+   "image": "feed-a-crowd/boxed-lunches/boneless-wings-boxed-lunch.webp",
+   "badge": null,
+   "categories": [
+    "boxed-lunches"
+   ]
+  },
+  "asian-zensation-zalad-boxed-lunch": {
+   "slug": "asian-zensation-zalad-boxed-lunch",
+   "section": "catering-menu",
+   "name": "Asian Zensation Zalad™ Boxed Lunch",
+   "price": 8.99,
+   "calories": {
+    "min": 630,
+    "max": 880
+   },
+   "image": "feed-a-crowd/boxed-lunches/asian-zensation-zalad-boxed-lunch.webp",
+   "badge": null,
+   "categories": [
+    "boxed-lunches"
+   ]
+  },
+  "house-zalad-boxed-lunch": {
+   "slug": "house-zalad-boxed-lunch",
+   "section": "catering-menu",
+   "name": "House Zalad Boxed Lunch",
+   "price": 9.99,
+   "calories": {
+    "min": 570,
+    "max": 870
+   },
+   "image": "feed-a-crowd/boxed-lunches/house-zalad-boxed-lunch.webp",
+   "badge": null,
+   "categories": [
+    "boxed-lunches"
+   ]
+  },
+  "cobb-zalad-boxed-lunch": {
+   "slug": "cobb-zalad-boxed-lunch",
+   "section": "catering-menu",
+   "name": "Cobb Zalad Boxed Lunch",
+   "price": 10.99,
+   "calories": {
+    "min": 690,
+    "max": 990
+   },
+   "image": "feed-a-crowd/boxed-lunches/cobb-zalad-boxed-lunch.webp",
+   "badge": null,
+   "categories": [
+    "boxed-lunches"
+   ]
+  },
+  "veggie-egg-roll-platter": {
+   "slug": "veggie-egg-roll-platter",
+   "section": "catering-menu",
+   "name": "Veggie Egg Roll Platter",
+   "price": 32.4,
+   "calories": {
+    "min": 2310,
+    "max": 2310
+   },
+   "image": "feed-a-crowd/sides-desserts-sauces-and-drinks/veggie-egg-roll-platter.webp",
+   "badge": null,
+   "categories": [
+    "sides-desserts-sauces-drinks"
+   ]
+  },
+  "cookie-platter": {
+   "slug": "cookie-platter",
+   "section": "catering-menu",
+   "name": "Cookie Platter",
+   "price": 12.99,
+   "calories": {
+    "min": 1990,
+    "max": 5990
+   },
+   "image": "feed-a-crowd/sides-desserts-sauces-and-drinks/cookie-platter.webp",
+   "badge": null,
+   "categories": [
+    "sides-desserts-sauces-drinks"
+   ]
+  },
+  "coleslaw": {
+   "slug": "coleslaw",
+   "section": "catering-menu",
+   "name": "Coleslaw",
+   "price": 2.99,
+   "calories": {
+    "min": 300,
+    "max": 1410
+   },
+   "image": "feed-a-crowd/sides-desserts-sauces-and-drinks/coleslaw.webp",
+   "badge": null,
+   "categories": [
+    "sides-desserts-sauces-drinks"
+   ]
+  },
+  "gallon-of-sweet-tea": {
+   "slug": "gallon-of-sweet-tea",
+   "section": "catering-menu",
+   "name": "Gallon of Sweet Tea",
+   "price": 6.99,
+   "calories": {
+    "min": 1750,
+    "max": 1750
+   },
+   "image": "feed-a-crowd/sides-desserts-sauces-and-drinks/gallon-of-sweet-tea.webp",
+   "badge": null,
+   "categories": [
+    "sides-desserts-sauces-drinks"
+   ]
+  },
+  "gallon-of-unsweetened-tea": {
+   "slug": "gallon-of-unsweetened-tea",
+   "section": "catering-menu",
+   "name": "Gallon of Unsweetened Tea",
+   "price": 6.99,
+   "calories": {
+    "min": 0,
+    "max": 0
+   },
+   "image": "feed-a-crowd/sides-desserts-sauces-and-drinks/gallon-of-unsweetened-tea.webp",
+   "badge": null,
+   "categories": [
+    "sides-desserts-sauces-drinks"
+   ]
+  }
+ }
+}

@@ -1,0 +1,19 @@
+/node_modules
+/.next/
+/out/
+/build
+.DS_Store
+*.pem
+npm-debug.log*
+.env*
+!.env.example
+.vercel
+next-env.d.ts
+
+# Private working folder: the Menu Auto export (input for npm run menu:update, see menuSourceDir
+# in menu.config.mjs) and research notes. The generated data/menu-data and public/images/menu are
+# committed instead, so the raw 9 MB export stays out of the repo.
+/research/
+
+# Keyword research (private working file, not part of the site)
+/Zaxbys Grouping - Keyword Groups.pdf

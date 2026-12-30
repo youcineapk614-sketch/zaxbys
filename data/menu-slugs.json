@@ -1,0 +1,694 @@
+{
+ "576100": {
+  "slug": "fried-white-cheddar-bites",
+  "section": "sides",
+  "source": "fried-white-cheddar-bites",
+  "name": "Fried White Cheddar Bites"
+ },
+ "576101": {
+  "slug": "fried-pickles",
+  "section": "sides",
+  "source": "fried-pickles",
+  "name": "Fried Pickles"
+ },
+ "576105": {
+  "slug": "crinkle-fries",
+  "section": "sides",
+  "source": "crinkle-fries",
+  "name": "Crinkle Fries"
+ },
+ "576106": {
+  "slug": "coleslaw-cup",
+  "section": "sides",
+  "source": "coleslaw-cup",
+  "name": "Coleslaw - Cup"
+ },
+ "576107": {
+  "slug": "basket-of-texas-toast",
+  "section": "sides",
+  "source": "basket-of-texas-toast",
+  "name": "Basket of Texas Toast"
+ },
+ "576108": {
+  "slug": "extra-chicken-finger",
+  "section": "sides",
+  "source": "extra-chicken-finger",
+  "name": "Extra Chicken Finger"
+ },
+ "576109": {
+  "slug": "the-nibbler",
+  "section": "sides",
+  "source": "the-nibbler",
+  "name": "The Nibbler"
+ },
+ "576111": {
+  "slug": "the-cobb-zalad",
+  "section": "salads-menu",
+  "source": "the-cobb-zalad",
+  "name": "The Cobb Zalad®"
+ },
+ "576112": {
+  "slug": "the-house-zalad",
+  "section": "salads-menu",
+  "source": "the-house-zalad",
+  "name": "The House Zalad®"
+ },
+ "576115": {
+  "slug": "drink",
+  "section": "drinks-menu",
+  "source": "drink",
+  "name": "Drink"
+ },
+ "576116": {
+  "slug": "gallon-of-tea",
+  "section": "drinks-menu",
+  "source": "gallon-of-tea",
+  "name": "Gallon of Tea"
+ },
+ "576117": {
+  "slug": "kids-drink",
+  "section": "drinks-menu",
+  "source": "kids-drink",
+  "name": "Kids Drink"
+ },
+ "576118": {
+  "slug": "milk",
+  "section": "drinks-menu",
+  "source": "milk",
+  "name": "Milk"
+ },
+ "576119": {
+  "slug": "apple-juice",
+  "section": "drinks-menu",
+  "source": "apple-juice",
+  "name": "Apple Juice"
+ },
+ "576135": {
+  "slug": "extra-sauce",
+  "section": "sauces",
+  "source": "extra-sauce",
+  "name": "Extra Sauce"
+ },
+ "576136": {
+  "slug": "extra-dressing",
+  "section": "sauces",
+  "source": "extra-dressing",
+  "name": "Extra Dressing"
+ },
+ "576153": {
+  "slug": "sauced-fingerz-platter",
+  "section": "catering-menu",
+  "source": "sauced-fingerz-platter",
+  "name": "Sauced Fingerz™ Platter"
+ },
+ "576154": {
+  "slug": "boneless-wings-platter",
+  "section": "catering-menu",
+  "source": "boneless-wings-platter",
+  "name": "Boneless Wings Platter"
+ },
+ "576155": {
+  "slug": "traditional-wings-platter",
+  "section": "catering-menu",
+  "source": "traditional-wings-platter",
+  "name": "Traditional Wings Platter"
+ },
+ "576159": {
+  "slug": "tater-chips-platter",
+  "section": "catering-menu",
+  "source": "tater-chips-platter",
+  "name": "Tater Chips Platter"
+ },
+ "576160": {
+  "slug": "texas-toast-platter",
+  "section": "catering-menu",
+  "source": "texas-toast-platter",
+  "name": "Texas Toast Platter"
+ },
+ "576388": {
+  "slug": "cookie-platter",
+  "section": "catering-menu",
+  "source": "cookie-platter",
+  "name": "Cookie Platter"
+ },
+ "576394": {
+  "slug": "gallon-of-sweet-tea",
+  "section": "catering-menu",
+  "source": "gallon-of-sweet-tea",
+  "name": "Gallon of Sweet Tea"
+ },
+ "576395": {
+  "slug": "gallon-of-unsweetened-tea",
+  "section": "catering-menu",
+  "source": "gallon-of-unsweetened-tea",
+  "name": "Gallon of Unsweetened Tea"
+ },
+ "576396": {
+  "slug": "extra-sauce-8-oz-576396",
+  "section": "catering-menu",
+  "source": "extra-sauce-8-oz-576396",
+  "name": "Extra Sauce - 8 oz",
+  "mergedInto": "846877"
+ },
+ "576535": {
+  "slug": "chicken-finger-plate",
+  "section": "chicken-fingers",
+  "source": "chicken-finger-plate",
+  "name": "Chicken Finger Plate"
+ },
+ "576544": {
+  "slug": "great-8-boneless-wings-meal",
+  "source": "great-8-boneless-wings-meal",
+  "name": "Great 8 Boneless Wings Meal"
+ },
+ "576561": {
+  "slug": "boneless-wings-meal",
+  "section": "chicken-fingers",
+  "source": "boneless-wings-meal",
+  "name": "Boneless Wings Meal"
+ },
+ "576570": {
+  "slug": "traditional-wings-meal",
+  "section": "chicken-fingers",
+  "source": "traditional-wings-meal",
+  "name": "Traditional Wings Meal"
+ },
+ "576580": {
+  "slug": "wings-things-meal",
+  "section": "chicken-fingers",
+  "source": "wings-things-meal",
+  "name": "Wings & Things Meal"
+ },
+ "577456": {
+  "slug": "chicken-fingerz-kids-meals",
+  "section": "kids-meals",
+  "source": "chicken-fingerz-kids-meals",
+  "name": "Chicken Fingerz™"
+ },
+ "577459": {
+  "slug": "grilled-cheese",
+  "section": "kids-meals",
+  "source": "grilled-cheese",
+  "name": "Grilled Cheese"
+ },
+ "578229": {
+  "slug": "chicken-fingerz",
+  "section": "sides",
+  "source": "chicken-fingerz",
+  "name": "Chicken Fingerz™"
+ },
+ "578230": {
+  "slug": "boneless-wings",
+  "section": "sides",
+  "source": "boneless-wings",
+  "name": "Boneless Wings"
+ },
+ "578258": {
+  "slug": "kickin-chicken-sandwich",
+  "section": "sandwiches",
+  "source": "kickin-chicken-sandwich",
+  "name": "Kickin Chicken Sandwich"
+ },
+ "579751": {
+  "slug": "zaxbys-signature-sandwich",
+  "section": "sandwiches",
+  "source": "zaxbys-signature-sandwich",
+  "name": "Zaxbys™ Signature Sandwich"
+ },
+ "579752": {
+  "slug": "zaxbys-spicy-signature-sandwich",
+  "section": "sandwiches",
+  "source": "zaxbys-spicy-signature-sandwich",
+  "name": "Zaxbys™ Spicy Signature Sandwich"
+ },
+ "579785": {
+  "slug": "frozen-lemonade",
+  "section": "drinks-menu",
+  "source": "frozen-lemonade",
+  "name": "Frozen Lemonade"
+ },
+ "582158": {
+  "slug": "handcrafted-peach-sweet-tea",
+  "section": "drinks-menu",
+  "source": "handcrafted-peach-sweet-tea",
+  "name": "Handcrafted Peach Sweet Tea"
+ },
+ "584892": {
+  "slug": "grilled-chicken-sandwich",
+  "section": "sandwiches",
+  "source": "grilled-chicken-sandwich",
+  "name": "Grilled Chicken Sandwich"
+ },
+ "590437": {
+  "slug": "coleslaw",
+  "section": "catering-menu",
+  "source": "coleslaw",
+  "name": "Coleslaw"
+ },
+ "590439": {
+  "slug": "chicken-fingerz-and-traditional-wings-zampler-platter",
+  "section": "catering-menu",
+  "source": "chicken-fingerz-and-traditional-wings-zampler-platter",
+  "name": "Chicken Fingerz™ and Traditional Wings Zampler Platter"
+ },
+ "590440": {
+  "slug": "chicken-fingerz-and-boneless-wings-zampler-platter",
+  "section": "catering-menu",
+  "source": "chicken-fingerz-and-boneless-wings-zampler-platter",
+  "name": "Chicken Fingerz™ and Boneless Wings Zampler Platter"
+ },
+ "595312": {
+  "slug": "chicken-fingerz-platter",
+  "section": "catering-menu",
+  "source": "chicken-fingerz-platter",
+  "name": "Chicken Fingerz™ Platter"
+ },
+ "607997": {
+  "slug": "2-nibblerz",
+  "section": "sides",
+  "source": "2-nibblerz",
+  "name": "2 Nibblerz®"
+ },
+ "615386": {
+  "slug": "nibblerz-platter",
+  "section": "catering-menu",
+  "source": "nibblerz-platter",
+  "name": "Nibblerz Platter"
+ },
+ "635587": {
+  "slug": "handcrafted-lemonade",
+  "section": "drinks-menu",
+  "source": "handcrafted-lemonade",
+  "name": "Handcrafted Lemonade"
+ },
+ "635588": {
+  "slug": "handcrafted-strawberry-lemonade",
+  "section": "drinks-menu",
+  "source": "handcrafted-strawberry-lemonade",
+  "name": "Handcrafted Strawberry Lemonade"
+ },
+ "635589": {
+  "slug": "handcrafted-lemonade-iced-tea",
+  "section": "drinks-menu",
+  "source": "handcrafted-lemonade-iced-tea",
+  "name": "Handcrafted Lemonade + Iced Tea"
+ },
+ "657081": {
+  "slug": "chocolate-chip-cookies",
+  "section": "desserts",
+  "source": "chocolate-chip-cookies",
+  "name": "Chocolate Chip Cookies"
+ },
+ "663138": {
+  "slug": "traditional-wings",
+  "section": "sides",
+  "source": "traditional-wings",
+  "name": "Traditional Wings"
+ },
+ "673958": {
+  "slug": "fried-cheesecake-bites-with-strawberry-sauce",
+  "section": "desserts",
+  "source": "fried-cheesecake-bites-with-strawberry-sauce",
+  "name": "Fried Cheesecake Bites with Strawberry Sauce"
+ },
+ "686417": {
+  "slug": "frozen-strawberry-lemonade",
+  "section": "drinks-menu",
+  "source": "frozen-strawberry-lemonade",
+  "name": "Frozen Strawberry Lemonade"
+ },
+ "696501": {
+  "slug": "zaxby-s-signature-sandwich-boxed-lunch",
+  "section": "catering-menu",
+  "source": "zaxby-s-signature-sandwich-boxed-lunch",
+  "name": "Zaxby's® Signature Sandwich Boxed Lunch"
+ },
+ "696502": {
+  "slug": "grilled-chicken-sandwich-boxed-lunch",
+  "section": "catering-menu",
+  "source": "grilled-chicken-sandwich-boxed-lunch",
+  "name": "Grilled Chicken Sandwich Boxed Lunch"
+ },
+ "696503": {
+  "slug": "fingerz-boxed-lunch",
+  "section": "catering-menu",
+  "source": "fingerz-boxed-lunch",
+  "name": "Fingerz™ Boxed Lunch"
+ },
+ "696504": {
+  "slug": "nibbler-boxed-lunch",
+  "section": "catering-menu",
+  "source": "nibbler-boxed-lunch",
+  "name": "Nibbler Boxed Lunch"
+ },
+ "696505": {
+  "slug": "boneless-wings-boxed-lunch",
+  "section": "catering-menu",
+  "source": "boneless-wings-boxed-lunch",
+  "name": "Boneless Wings Boxed Lunch"
+ },
+ "696506": {
+  "slug": "house-zalad-boxed-lunch",
+  "section": "catering-menu",
+  "source": "house-zalad-boxed-lunch",
+  "name": "House Zalad Boxed Lunch"
+ },
+ "696507": {
+  "slug": "cobb-zalad-boxed-lunch",
+  "section": "catering-menu",
+  "source": "cobb-zalad-boxed-lunch",
+  "name": "Cobb Zalad Boxed Lunch"
+ },
+ "723832": {
+  "slug": "asian-zensation-zalad",
+  "section": "salads-menu",
+  "source": "asian-zensation-zalad",
+  "name": "Asian Zensation Zalad™"
+ },
+ "723835": {
+  "slug": "veggie-egg-rolls",
+  "section": "sides",
+  "source": "veggie-egg-rolls",
+  "name": "Veggie Egg Rolls"
+ },
+ "725816": {
+  "slug": "vanilla-milkshake",
+  "section": "desserts",
+  "source": "vanilla-milkshake",
+  "name": "Vanilla Milkshake"
+ },
+ "725817": {
+  "slug": "strawberry-milkshake",
+  "section": "desserts",
+  "source": "strawberry-milkshake",
+  "name": "Strawberry Milkshake"
+ },
+ "725818": {
+  "slug": "chocolate-milkshake",
+  "section": "desserts",
+  "source": "chocolate-milkshake",
+  "name": "Chocolate Milkshake"
+ },
+ "725819": {
+  "slug": "birthday-cake-milkshake",
+  "section": "desserts",
+  "source": "birthday-cake-milkshake",
+  "name": "Birthday Cake Milkshake"
+ },
+ "781989": {
+  "slug": "house-zalad-platter",
+  "section": "catering-menu",
+  "source": "house-zalad-platter",
+  "name": "House Zalad Platter"
+ },
+ "781994": {
+  "slug": "cobb-zalad-platter",
+  "section": "catering-menu",
+  "source": "cobb-zalad-platter",
+  "name": "Cobb Zalad Platter"
+ },
+ "781995": {
+  "slug": "garden-zalad-platter",
+  "section": "catering-menu",
+  "source": "garden-zalad-platter",
+  "name": "Garden Zalad Platter"
+ },
+ "802376": {
+  "slug": "gallon-of-tea-802376",
+  "section": "catering-menu",
+  "source": "gallon-of-tea-catering",
+  "name": "Gallon of Tea",
+  "mergedInto": "576116"
+ },
+ "830588": {
+  "slug": "blue-zalad",
+  "section": "salads-menu",
+  "source": "blue-zalad",
+  "name": "Blue Zalad"
+ },
+ "846877": {
+  "slug": "extra-sauce-8-oz",
+  "section": "sauces",
+  "source": "extra-sauce-8-oz",
+  "name": "Extra Sauce - 8 oz"
+ },
+ "851777": {
+  "slug": "asian-slaw",
+  "section": "sides",
+  "source": "asian-slaw",
+  "name": "Asian Slaw"
+ },
+ "858526": {
+  "slug": "asian-zensation-zalad-platter",
+  "section": "catering-menu",
+  "source": "asian-zensation-zalad-platter",
+  "name": "Asian Zensation Zalad™ Platter"
+ },
+ "860639": {
+  "slug": "asian-zensation-zalad-boxed-lunch",
+  "section": "catering-menu",
+  "source": "asian-zensation-zalad-boxed-lunch",
+  "name": "Asian Zensation Zalad™ Boxed Lunch"
+ },
+ "860788": {
+  "slug": "veggie-egg-roll-platter",
+  "section": "catering-menu",
+  "source": "veggie-egg-roll-platter",
+  "name": "Veggie Egg Roll Platter"
+ },
+ "860889": {
+  "slug": "chicken-fingerz-tater-chips-zax-packz-860889",
+  "section": "catering-menu",
+  "source": "chicken-fingerz-tater-chips-zax-packz-catering",
+  "name": "Chicken Fingerz™ & Tater Chips Zax Packz",
+  "mergedInto": "1161197"
+ },
+ "860890": {
+  "slug": "boneless-wings-zax-packz-with-tater-chips-860890",
+  "section": "catering-menu",
+  "source": "boneless-wings-zax-packz-with-tater-chips-catering",
+  "name": "Boneless Wings Zax Packz with Tater Chips",
+  "mergedInto": "1161198"
+ },
+ "872356": {
+  "slug": "chicken-fajita-quesadilla",
+  "section": "sides",
+  "source": "chicken-fajita-quesadilla",
+  "name": "Chicken Fajita Quesadilla"
+ },
+ "872357": {
+  "slug": "chicken-bacon-ranch-quesadilla",
+  "section": "sides",
+  "source": "chicken-bacon-ranch-quesadilla",
+  "name": "Chicken Bacon Ranch Quesadilla"
+ },
+ "879415": {
+  "slug": "gallon-of-lemonade",
+  "section": "drinks-menu",
+  "source": "gallon-of-lemonade",
+  "name": "Gallon of Lemonade"
+ },
+ "879416": {
+  "slug": "gallon-of-lemonade-879416",
+  "section": "catering-menu",
+  "source": "gallon-of-lemonade-879416",
+  "name": "Gallon of Lemonade",
+  "mergedInto": "879415"
+ },
+ "954484": {
+  "slug": "zax-sauce-16-oz-954484",
+  "section": "catering-menu",
+  "source": "zax-sauce-16-oz-954484",
+  "name": "Zax Sauce® – 16 OZ",
+  "mergedInto": "954486"
+ },
+ "954486": {
+  "slug": "zax-sauce-16-oz",
+  "section": "sauces",
+  "source": "zax-sauce-16-oz",
+  "name": "Zax Sauce® – 16 OZ"
+ },
+ "985834": {
+  "slug": "extra-dry-rub",
+  "section": "sauces",
+  "source": "extra-dry-rub",
+  "name": "Extra Dry Rub"
+ },
+ "1057931": {
+  "slug": "dry-rub-wings-things-meal",
+  "section": "specials",
+  "source": "dry-rub-wings-things-meal",
+  "name": "Dry Rub Wings & Things Meal"
+ },
+ "1057932": {
+  "slug": "dry-rub-traditional-wings-meal",
+  "section": "specials",
+  "source": "dry-rub-traditional-wings-meal",
+  "name": "Dry Rub Traditional Wings Meal"
+ },
+ "1057933": {
+  "slug": "dry-rub-chicken-finger-plate",
+  "section": "specials",
+  "source": "dry-rub-chicken-finger-plate",
+  "name": "Dry Rub Chicken Finger Plate"
+ },
+ "1101137": {
+  "slug": "30-wings-for-30",
+  "section": "specials",
+  "source": "30-wings-for-30",
+  "name": "30 Wings for $30"
+ },
+ "1105858": {
+  "slug": "20-wings-for-20",
+  "section": "specials",
+  "source": "20-wings-for-20",
+  "name": "20 Wings for $20"
+ },
+ "1121983": {
+  "slug": "chicken-bacon-ranch-loaded-fries",
+  "section": "sides",
+  "source": "chicken-bacon-ranch-loaded-fries",
+  "name": "Chicken Bacon Ranch Loaded Fries"
+ },
+ "1153090": {
+  "slug": "lemon-pepper-wings-things-meal",
+  "section": "specials",
+  "source": "lemon-pepper-wings-things-meal",
+  "name": "Lemon Pepper Wings & Things Meal"
+ },
+ "1161196": {
+  "slug": "boneless-wings-zax-packz",
+  "section": "family-meals",
+  "source": "boneless-wings-zax-packz",
+  "name": "Boneless Wings Zax Packz"
+ },
+ "1161197": {
+  "slug": "chicken-fingerz-tater-chips-zax-packz",
+  "section": "family-meals",
+  "source": "chicken-fingerz-tater-chips-zax-packz",
+  "name": "Chicken Fingerz™ & Tater Chips Zax Packz"
+ },
+ "1161198": {
+  "slug": "boneless-wings-zax-packz-with-tater-chips",
+  "section": "family-meals",
+  "source": "boneless-wings-zax-packz-with-tater-chips",
+  "name": "Boneless Wings Zax Packz with Tater Chips"
+ },
+ "1161206": {
+  "slug": "3-nibblerz",
+  "section": "sandwiches",
+  "source": "3-nibblerz",
+  "name": "3 Nibblerz®"
+ },
+ "1161812": {
+  "slug": "big-zax-snak-meal",
+  "section": "chicken-fingers",
+  "source": "big-zax-snak-meal",
+  "name": "Big Zax Snak® Meal"
+ },
+ "1164404": {
+  "slug": "chicken-fingerz-zax-packz",
+  "section": "family-meals",
+  "source": "chicken-fingerz-zax-packz",
+  "name": "Chicken Fingerz™ Zax Packz"
+ },
+ "1175020": {
+  "slug": "lemon-pepper-hot-wings-things",
+  "section": "specials",
+  "source": "lemon-pepper-hot-wings-things",
+  "name": "Lemon Pepper Hot Wings & Things"
+ },
+ "1175028": {
+  "slug": "honey-chipotle-wings-things",
+  "section": "specials",
+  "source": "honey-chipotle-wings-things",
+  "name": "Honey Chipotle Wings & Things"
+ },
+ "1175033": {
+  "slug": "honey-chipotle-great-8-boneless-wings-meal",
+  "section": "specials",
+  "source": "honey-chipotle-great-8-boneless-wings-meal",
+  "name": "Honey Chipotle Great 8 Boneless Wings Meal"
+ },
+ "1175050": {
+  "slug": "honey-chipotle-chicken-finger-plate",
+  "section": "specials",
+  "source": "honey-chipotle-chicken-finger-plate",
+  "name": "Honey Chipotle Chicken Finger Plate"
+ },
+ "1175055": {
+  "slug": "peppermint-cookies-cream-milkshake",
+  "section": "desserts",
+  "source": "peppermint-cookies-cream-milkshake",
+  "name": "Peppermint Cookies & Cream Milkshake"
+ },
+ "1178223": {
+  "slug": "lemon-pepper-traditional-wings-meal",
+  "section": "specials",
+  "source": "lemon-pepper-traditional-wings-meal",
+  "name": "Lemon Pepper Traditional Wings Meal"
+ },
+ "1178245": {
+  "slug": "lemon-pepper-chicken-finger-plate",
+  "section": "specials",
+  "source": "lemon-pepper-chicken-finger-plate",
+  "name": "Lemon Pepper Chicken Finger Plate"
+ },
+ "1189596": {
+  "slug": "bottle-water",
+  "section": "drinks-menu",
+  "source": "bottle-water",
+  "name": "Bottle Water"
+ },
+ "1189597": {
+  "slug": "bottle-water-1189597",
+  "section": "catering-menu",
+  "source": "bottle-water-1189597",
+  "name": "Bottle Water",
+  "mergedInto": "1189596"
+ },
+ "1198422": {
+  "slug": "sauce-the-hallz-bundle",
+  "section": "catering-menu",
+  "source": "sauce-the-hallz-bundle",
+  "name": "Sauce The Hallz Bundle"
+ },
+ "1198432": {
+  "slug": "3-fingers-boxed-lunch-w-bottled-water",
+  "section": "catering-menu",
+  "source": "3-fingers-boxed-lunch-w-bottled-water",
+  "name": "3 Fingers Boxed Lunch w/ Bottled Water"
+ },
+ "1198433": {
+  "slug": "signature-sandwich-boxed-lunch-w-bottled-water",
+  "section": "catering-menu",
+  "source": "signature-sandwich-boxed-lunch-w-bottled-water",
+  "name": "Signature Sandwich Boxed Lunch w/ Bottled Water"
+ },
+ "1199256": {
+  "slug": "chicken-fingerz-zax-pack-w-gallon-of-tea",
+  "section": "family-meals",
+  "source": "chicken-fingerz-zax-pack-w-gallon-of-tea",
+  "name": "Chicken Fingerz Zax Pack w/ Gallon of Tea"
+ },
+ "1199257": {
+  "slug": "chicken-fingerz-zax-pack-w-gallon-of-tea-1199257",
+  "section": "catering-menu",
+  "source": "chicken-fingerz-zax-pack-w-gallon-of-tea-catering",
+  "name": "Chicken Fingerz Zax Pack w/ Gallon of Tea",
+  "mergedInto": "1199256"
+ },
+ "1199258": {
+  "slug": "boneless-wingz-zax-pack-w-gallon-of-tea",
+  "section": "family-meals",
+  "source": "boneless-wingz-zax-pack-w-gallon-of-tea",
+  "name": "Boneless Wingz Zax Pack w/ Gallon of Tea"
+ },
+ "1199259": {
+  "slug": "boneless-wingz-zax-pack-w-gallon-of-tea-1199259",
+  "section": "catering-menu",
+  "source": "boneless-wingz-zax-pack-w-gallon-of-tea-catering",
+  "name": "Boneless Wingz Zax Pack w/ Gallon of Tea",
+  "mergedInto": "1199258"
+ }
+}

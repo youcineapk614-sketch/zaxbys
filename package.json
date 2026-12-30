@@ -1,0 +1,37 @@
+{
+  "name": "zaxbys-menu",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "eslint .",
+    "pdf": "node scripts/build-pdf.mjs",
+    "menu:update": "node scripts/menu-update.mjs",
+    "jobs:update": "node scripts/jobs-update.mjs",
+    "geo:build": "node scripts/geo-build.mjs"
+  },
+  "dependencies": {
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.1",
+    "postcss": "^8.5.30",
+    "tailwindcss": "^4.3.3"
+  },
+  "overrides": {
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "^11.0.1"
+    },
+    "cross-spawn": "^7.1.2",
+    "flatted": "^3.5.0"
+  }
+}

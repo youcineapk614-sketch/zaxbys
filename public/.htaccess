@@ -1,0 +1,16 @@
+# Applies to static files Hostinger serves straight from /public (images, PDF).
+# Pages get the same headers from next.config.mjs. HTTP->HTTPS is handled by Hostinger.
+
+Options -Indexes
+
+# www -> apex (301). Pages get the same redirect from next.config.mjs.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} ^www\.zaxbymenu\.com$ [NC]
+  RewriteRule ^(.*)$ https://zaxbymenu.com/$1 [R=301,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Images and the menu PDF are indexable since launch (2026-12-01); the image sitemap lists the photos.
+  Header set X-Content-Type-Options "nosniff"
+</IfModule>
